@@ -116,7 +116,7 @@ object aurora{
     }
 
     method recibirTrabajo() {
-        
+
     }
 
     method otorgarValor(){
